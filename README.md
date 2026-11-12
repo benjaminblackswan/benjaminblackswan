@@ -3,7 +3,6 @@
             
 * 🛢 Data Engineering Manager at IHACPA.
 * 🏛 Experienced in both Federal and State Government departments.
-* 🕵🏻 AGSVA NV1 Security Clearance Holder
 
 
 # Experiences
