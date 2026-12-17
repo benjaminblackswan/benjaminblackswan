@@ -7,8 +7,12 @@
 
 # Experiences
 
+### Cloud and Data Engineer
+Digital Canberra 📅Nov 2026 - Present📍Canberra
+
+
 ### Data Engineering Manager | EL1
-IHACPA 📅Nov 2025 - Present 📍Sydney
+IHACPA 📅Nov 2025 - Nov 2026 📍Sydney
 * Managing IHACPA data collections, ensuring data quality, security, and compliance across acquisition, validation, and reporting.
 * Overseeing automated data submissions and realignments within IHACPA’s secure data management system.
 * Designing and implementing scalable, cloud-based data pipelines and ML workflows meeting performance and governance standards.
