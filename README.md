@@ -94,7 +94,7 @@ Human Languages: Chinese (汉语水平考试六级）| Japanese (日本語能力
 ### Quantified Self
 |Domain|Power BI Link|No. of Pages|Inception Year|Status|Repository|Youtube Channel|
 |-------------|------------|-------------|------------|------------|------------|------------|
-|Health and Exercises|[Health and Exercises Dashboard](https://app.fabric.microsoft.com/view?r=eyJrIjoiOTBiOWViM2UtZmEwNC00ZGY2LWIwNDAtOGM3YmQ1MzBlMjZjIiwidCI6IjM4Zjk1YWI4LWJkYTYtNDg4MC1iMjg0LWMzYWMwMzAyMzgzYSJ9) |5|2022|Active|[Link](https://github.com/benjaminblackswan/quantified-self/tree/main/Strength%20Training)|[@ben_strength](https://www.youtube.com/@ben_strength)|
+|Health and Exercises|[Health and Exercises Dashboard](https://app.fabric.microsoft.com/view?r=eyJrIjoiYzhkZWI0MDAtODk2Ni00MGQyLThjODQtMjZhMmYwMjFjOTIyIiwidCI6IjM4Zjk1YWI4LWJkYTYtNDg4MC1iMjg0LWMzYWMwMzAyMzgzYSJ9) |5|2022|Active|[Link](https://github.com/benjaminblackswan/quantified-self/tree/main/Strength%20Training)|[@ben_strength](https://www.youtube.com/@ben_strength)|
 |Gaming|[Gaming Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZWYyZGYyOTgtMmE1ZC00MmZlLTkxODUtZTEzMGM3YmM0ZmQ3IiwidCI6IjM4Zjk1YWI4LWJkYTYtNDg4MC1iMjg0LWMzYWMwMzAyMzgzYSJ9)|1|2021|Active|[Link](https://github.com/benjaminblackswan/quantified-self/tree/main/Gaming)|[@ben_game](https://www.youtube.com/@ben_game)|
 
 
